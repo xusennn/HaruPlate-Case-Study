@@ -1,0 +1,28 @@
+{
+  "snacks": [
+    {
+      "name": "Oat Bars",
+      "sku": "OAT-BAR-12",
+      "pack": "carton of 12",
+      "price_myr": "RM38.00"
+    },
+    {
+      "name": "Fruit Puree Pouches",
+      "sku": "PUREE-PCH-24",
+      "pack": "carton of 24",
+      "price_myr": "RM62.00"
+    }
+  ],
+  "workshop": {
+    "name": "Little Food School",
+    "duration_minutes": 60,
+    "age_min": 4,
+    "age_max": 10,
+    "pilot": "For the first three months it is a pilot at no charge to the venue, once a month."
+  },
+  "limits": {
+    "workshops_per_month": 6,
+    "founder_visits_per_week": 6,
+    "sample_packs_per_week": 5
+  }
+}

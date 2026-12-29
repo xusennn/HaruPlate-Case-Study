@@ -1,0 +1,369 @@
+{
+  "V01": {
+    "note_sha256": "853306353bf557c0b648f8add9140e045dfbea60e9cf3e6e1b256ec3bb9acd57",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Birthday party packages.",
+        "Cafe serves sandwiches, fries and snacks.",
+        "Instagram 18k followers."
+      ]
+    }
+  },
+  "V02": {
+    "note_sha256": "2c7c03da52050425fb202cd651e478865d16525fe1187c0f1e3faf2ea60f34ac",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "STEM and art classes",
+        "about 120 enrolled students",
+        "No cafe"
+      ]
+    }
+  },
+  "V03": {
+    "note_sha256": "2c77999bd2c0db4e063c767838ba96d14c7a2625d9a7bfea7b1e3f1455315041",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "outsourced",
+      "notes_language": "en",
+      "exclusive_fnb": true,
+      "evidence": [
+        "Cafe run by SnackCo",
+        "under an exclusive F&B contract until 2027"
+      ]
+    }
+  },
+  "V04": {
+    "note_sha256": "0f7caa91d8d4431f3d4d3314993cfa42be7743350c11eeaf0c9dee1398ab7f09",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Cafe with soft play area.",
+        "Healthy menu.",
+        "Weekend waitlist."
+      ]
+    }
+  },
+  "V05": {
+    "note_sha256": "cf0f56176cef649c08542fe71e95bd8098ceeec233f5f38073a79d66b499a21c",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Same venue listed on a second directory."
+      ]
+    }
+  },
+  "V06": {
+    "note_sha256": "5172f4f00dc9b9825dfef5bb9e91844bc094ddcab52f90374b58474359bca604",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Tuition for primary and secondary students.",
+        "Some holiday workshops."
+      ]
+    }
+  },
+  "V07": {
+    "note_sha256": "e15a0ca3f2a10294af8de924d68aba890137e67b9de5401d8331a3624dd9fd93",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "mall",
+      "cafe_operator": "outsourced",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Located inside a mall.",
+        "Lease and promotions decided by mall management."
+      ]
+    }
+  },
+  "V08": {
+    "note_sha256": "9f87319015041a70035c498063280c00d043c6495c7af5253e60f811562aa657",
+    "facts": {
+      "closed_status": "temporary",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Temporarily closed for renovation",
+        "reopening February 2027",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V09": {
+    "note_sha256": "dc732d3c7bdeb566ef68ca3240809130f36df1f0a9fd4802a5919e0d17e6590c",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Kids gym and martial arts classes.",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V10": {
+    "note_sha256": "ec8990e87519baab30672a0d11a0f991b26d4cb2e225c7ed7c6125205c093680",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "\"Baby swim and massage.\"",
+        "\"Cafe model field: none\""
+      ]
+    }
+  },
+  "V11": {
+    "note_sha256": "2416bd100dcf8d00bc9a7d1d25fd0b8cea36f84ddfc6a0b4d92038bd5ff6be40",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Weekend art and kids cooking classes.",
+        "Teaching kitchen on site.",
+        "Cafe model field: none (teaching kitchen)"
+      ]
+    }
+  },
+  "V12": {
+    "note_sha256": "7a201e7cd846162114c86b8cde409bcfdc5133f46186ed3aa9e508f406b561b9",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "ms",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Kafe dalaman",
+        "snek dan minuman untuk kanak-kanak",
+        "Ruang bermain lembut"
+      ]
+    }
+  },
+  "V13": {
+    "note_sha256": "7beb10441a4a317b6936e869708b7d3b837c0eaafd7b63b1c9cf38b50f3041d0",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "unknown",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Birthday parties.",
+        "Cafe operator not stated."
+      ]
+    }
+  },
+  "V14": {
+    "note_sha256": "3cc27afc65792b78655590d02639af5bf8344faee92a9966035c1cd9c4c24816",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Exam tuition only.",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V15": {
+    "note_sha256": "83e2cad54e1d6a44d9894c520f13a51a9b069157a503ada1c4d0c9b6fb1be693",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "franchise_hq",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "\"Franchise outlet.\"",
+        "\"Menu, suppliers and promotions decided by franchisor head office.\""
+      ]
+    }
+  },
+  "V16": {
+    "note_sha256": "cb041c3e35e97621038ef11ec951a79f64d3d6d1cac6507472d94e5e5ef5b33e",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "franchise_hq",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Franchisor for 9 outlets nationwide",
+        "4 in Klang Valley"
+      ]
+    }
+  },
+  "V17": {
+    "note_sha256": "7e0e7f3793a449e627d0c61bd694fed24cfcba74c26c1253a8771c2d08e69fbb",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Kids cooking classes and holiday camps.",
+        "Runs its own food workshops."
+      ]
+    }
+  },
+  "V18": {
+    "note_sha256": "47c1ea332b84ac575c9c383055e7b7c73a86b230f22148d4ea2cc6409e59f9c0",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Kindergarten and daycare.",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V19": {
+    "note_sha256": "02aeb47a4a99677d0292f1b86696949a5ba219e6ccab8d587dcdec2edd9812e3",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Premium climbing and play venue.",
+        "Cafe with a children's menu."
+      ]
+    }
+  },
+  "V20": {
+    "note_sha256": "e7262578f46f9882f6069bd3a05e16bbfa0dc7185589b99aa5ed845756404b05",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "unknown",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Junk row."
+      ]
+    }
+  },
+  "V21": {
+    "note_sha256": "f7b45fef55d66f948d4dc30c461711fca678dbd8ebe316d20789169214341843",
+    "facts": {
+      "closed_status": "permanent",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "PERMANENTLY CLOSED per latest directory update.",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V22": {
+    "note_sha256": "80af1565f2750a50c75e0e1976e82bd36dea278cf6339fce2c421031eae48e74",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Small playgroup, 80 children enrolled.",
+        "Parent events every quarter."
+      ]
+    }
+  },
+  "V23": {
+    "note_sha256": "977ef10a3c68c5aaac65849a1dfd5e599b0cbde540df835d215e396e96122d2a",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "unknown",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Mainly weekend birthday parties."
+      ]
+    }
+  },
+  "V24": {
+    "note_sha256": "ec9968f1676bf270afe85479453e47f8f1dc4fc4d85e9392ae7f6616bcba6b97",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Math, English and robotics.",
+        "Holiday camps.",
+        "Cafe model field: none"
+      ]
+    }
+  },
+  "V25": {
+    "note_sha256": "09860e75001cd14475f63292d1b50f3176b1346ecd7c895ab75a4c9b347e7752",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "in-house",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Family-friendly cafe with a small play corner."
+      ]
+    }
+  },
+  "V26": {
+    "note_sha256": "e19e252db2c2c7b22955b5c9ddf8462b1b15b4da8cb49bdcb48af0b17cc372ee",
+    "facts": {
+      "closed_status": "open",
+      "decision_maker": "unknown",
+      "cafe_operator": "none",
+      "notes_language": "en",
+      "exclusive_fnb": false,
+      "evidence": [
+        "Weekend outdoor play sessions.",
+        "Run by a small team."
+      ]
+    }
+  }
+}

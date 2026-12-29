@@ -1,0 +1,27 @@
+﻿venue_id,name,type_raw,area,cafe_model,age_range,price_note,weekly_visitors_est,contact,source_note
+V01,Tumble Tots Playhouse,play cafe,Mont Kiara,in-house,1-8,RM45 weekday / RM65 weekend per child,900,hello@tumbletots.example; +60 3-5550 2001,"Birthday party packages. Cafe serves sandwiches, fries and snacks. Instagram 18k followers."
+V02,Little Explorers Enrichment,enrichment centre,Bangsar,none,3-10,Programs from RM480 per month,300,enrol@littleexplorers.example,"STEM and art classes, about 120 enrolled students. No cafe."
+V03,Bouncy Barn,trampoline / playground,Setia Alam,outsourced,3-12,RM38 per child,1200,info@bouncybarn.example,Cafe run by SnackCo under an exclusive F&B contract until 2027.
+V04,Seedling Play Cafe,play cafe,TTDI,in-house,0-6,"RM30 per child, adults free",650,+60 12-555 2004 (WhatsApp),Cafe with soft play area. Healthy menu. Weekend waitlist.
+V05,SEEDLING PLAY CAFÉ (TTDI),play cafe,TTDI,in-house,0-6,,,seedlingplay.example/contact,Same venue listed on a second directory.
+V06,Brainy Bunch Learning Hub,tuition / enrichment,Kota Damansara,none,7-16,Tuition RM250 per subject,200,info@brainybunch.example,Tuition for primary and secondary students. Some holiday workshops.
+V07,KiddieZone Indoor Playground,mall playground,Bandar Utama,outsourced (mall food court),2-10,RM28 per child,1500,kiddiezone@mallmgmt.example,Located inside a mall. Lease and promotions decided by mall management.
+V08,The Mud Pit Outdoor Adventure,outdoor playground,Puchong,none,4-12,RM25 per child,400,+60 3-5550 2008,"Temporarily closed for renovation, reopening February 2027."
+V09,FitKids Gym & Martial Arts,sports / gym,Cheras,none,5-14,Memberships RM180 per month,250,+60 12-555 2009,Kids gym and martial arts classes.
+V10,Cuddle Corner Baby Spa,baby spa,Desa ParkCity,none,0-1,RM120 per session,60,cuddle@babyspa.example,Baby swim and massage.
+V11,Wonder Workshop Studio,enrichment centre (art and cooking),Desa ParkCity,none (teaching kitchen),4-12,RM60 per class,350,hello@wonderworkshop.example,Weekend art and kids cooking classes. Teaching kitchen on site.
+V12,PlayHaus Subang,play cafe,Subang Jaya (SS15),in-house,1-7,RM32 per child,700,+60 12-555 2012,"Kafe dalaman, snek dan minuman untuk kanak-kanak. Ruang bermain lembut."
+V13,Kinder Kingdom Playcentre,indoor playground,USJ,unknown,2-9,RM30 per child,600,+60 3-5550 2013,Birthday parties. Cafe operator not stated.
+V14,Aunty Lim's Tuition Centre,tuition,Cheras,none,7-17,,80,+60 3-5550 2014,Exam tuition only.
+V15,Giggles & Co (Mont Kiara),franchise play cafe,Mont Kiara,in-house (franchisee),1-8,RM48 per child,800,mk@giggles.example,"Franchise outlet. Menu, suppliers and promotions decided by franchisor head office."
+V16,Giggles & Co Head Office,franchisor head office,Petaling Jaya (Section 17),n/a,,,,partnerships@giggles.example,"Franchisor for 9 outlets nationwide, 4 in Klang Valley."
+V17,Little Chef Kids Cooking School,enrichment centre (cooking),Bangsar,none (teaching kitchen),5-12,RM85 per class,250,+60 12-555 2017 (WhatsApp),Kids cooking classes and holiday camps. Runs its own food workshops.
+V18,Sunshine Kindergarten & Childcare,childcare,Setia Alam,none,2-6,,120,info@sunshinekids.example,Kindergarten and daycare.
+V19,Adventure Hub Climbing & Play,indoor climbing and play,Damansara Heights,in-house,5-15,RM55 per child,500,Instagram DM only (@adventurehub.example),Premium climbing and play venue. Cafe with a children's menu.
+V20,test venue,test,,,,,,,Junk row.
+V21,Jungle Jim Indoor Play,indoor playground,Bandar Utama,none,2-10,,,+60 3-5550 2021,PERMANENTLY CLOSED per latest directory update.
+V22,Tiny Hands Montessori Playgroup,playgroup,Mont Kiara,none,2-5,RM900 per month,80,hello@tinyhands.example,"Small playgroup, 80 children enrolled. Parent events every quarter."
+V23,Fun Factory Party Place,birthday party and play venue,Sri Petaling,unknown,2-10,RM35 per child,800,+60 3-5550 2023,Mainly weekend birthday parties.
+V24,Bright Sparks Enrichment,enrichment centre,Puchong,none,4-12,Programs from RM320 per month,500,info@brightsparks.example; +60 3-5550 2024,"Math, English and robotics. Holiday camps."
+V25,Cosy Corner Cafe,family cafe,TTDI,in-house,0-12,"Cafe, no entry fee",300,+60 12-555 2025,Family-friendly cafe with a small play corner.
+V26,Muddy Boots Nature Play,nature play school,Bangsar,none,3-9,RM70 per session,150,+60 12-555 2026 (WhatsApp),Weekend outdoor play sessions. Run by a small team.

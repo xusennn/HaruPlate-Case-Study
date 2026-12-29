@@ -1,0 +1,1 @@
+# Standard library only. OpenAI is called over HTTPS when OPENAI_API_KEY is set.

@@ -1,0 +1,40 @@
+{
+  "requested_llm_mode": "openai",
+  "llm_mode": "openai",
+  "openai_successes": 26,
+  "cache_hits": 0,
+  "cache_fallbacks": 0,
+  "rule_fallbacks": 0,
+  "venue_count": 26,
+  "fit": 9,
+  "not_fit": 5,
+  "needs_human": 12,
+  "top8": [
+    "V01",
+    "V02",
+    "V04",
+    "V11",
+    "V12",
+    "V19",
+    "V24",
+    "V25"
+  ],
+  "cluster_top5": [
+    "Desa ParkCity",
+    "Bandar Utama",
+    "Mont Kiara",
+    "TTDI",
+    "Puchong"
+  ],
+  "cluster_alt_top5": [
+    "Desa ParkCity",
+    "Bandar Utama",
+    "Mont Kiara",
+    "Puchong",
+    "TTDI"
+  ],
+  "cluster_top5_changed": true,
+  "drafts": 8,
+  "drafts_grounded": true,
+  "manual_disagreements": 0
+}

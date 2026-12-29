@@ -1,0 +1,20 @@
+# Secrets. Never submit a real key.
+.env
+.env.*
+!.env.example
+
+# Python bytecode and local caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original case-study brief. Do not submit it back.
+CaseStudy_XusenGuan_VenuePartnershipAgent.docx

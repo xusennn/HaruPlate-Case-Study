@@ -1,0 +1,13 @@
+﻿venue_id,name,reason,flags
+V03,Bouncy Barn,Exclusive F&B contract; snacks are blocked and a founder should decide.,exclusive_supplier
+V06,Brainy Bunch Learning Hub,Borderline venue type: tuition / enrichment.,
+V07,KiddieZone Indoor Playground,Mall-controlled venue; mall management decides.,mall_controlled
+V08,The Mud Pit Outdoor Adventure,Temporarily closed.,closed
+V09,FitKids Gym & Martial Arts,Borderline venue type: sports / gym.,
+V15,Giggles & Co (Mont Kiara),Franchise outlet; decisions sit with head office.,franchise
+V16,Giggles & Co Head Office,"Franchisor head office, not a single venue operator.",franchise|area_unmatched
+V17,Little Chef Kids Cooking School,Venue already runs its own food workshops.,
+V18,Sunshine Kindergarten & Childcare,Borderline venue type: childcare.,
+V22,Tiny Hands Montessori Playgroup,Borderline venue type: playgroup.,
+V23,Fun Factory Party Place,Area is not in the neighbourhood table.,area_unmatched|cafe_unknown
+V26,Muddy Boots Nature Play,Borderline venue type: nature play school.,

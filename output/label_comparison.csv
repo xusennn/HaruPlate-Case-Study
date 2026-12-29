@@ -1,0 +1,27 @@
+﻿venue_id,my_decision,module_decision,my_type,module_offer,agree,module_reason
+V01,fit,fit,both,both,yes,Core target venue; offer angle is both.
+V02,fit,fit,workshop only,workshop only,yes,Core target venue; offer angle is workshop only.
+V03,needs_human,needs_human,,,yes,Exclusive F&B contract; snacks are blocked and a founder should decide.
+V04,fit,fit,both,both,yes,Core target venue; offer angle is both.
+V05,not_fit,not_fit,,,yes,Duplicate copy of another listing.
+V06,needs_human,needs_human,,,yes,Borderline venue type: tuition / enrichment.
+V07,needs_human,needs_human,,,yes,Mall-controlled venue; mall management decides.
+V08,needs_human,needs_human,,,yes,Temporarily closed.
+V09,needs_human,needs_human,,,yes,Borderline venue type: sports / gym.
+V10,not_fit,not_fit,,,yes,Clearly outside the target venue types.
+V11,fit,fit,workshop only,workshop only,yes,Core target venue; offer angle is workshop only.
+V12,fit,fit,both,both,yes,Core target venue; offer angle is both.
+V13,fit,fit,workshop only,workshop only,yes,"Core target venue; cafe operator is unknown so snacks are blocked, workshop is still possible."
+V14,not_fit,not_fit,,,yes,Clearly outside the target venue types.
+V15,needs_human,needs_human,,,yes,Franchise outlet; decisions sit with head office.
+V16,needs_human,needs_human,,,yes,"Franchisor head office, not a single venue operator."
+V17,needs_human,needs_human,,,yes,Venue already runs its own food workshops.
+V18,needs_human,needs_human,,,yes,Borderline venue type: childcare.
+V19,fit,fit,both,both,yes,Core target venue; offer angle is both.
+V20,not_fit,not_fit,,,yes,"Missing minimum fields: area, contact."
+V21,not_fit,not_fit,,,yes,Permanently closed.
+V22,needs_human,needs_human,,,yes,Borderline venue type: playgroup.
+V23,needs_human,needs_human,,,yes,Area is not in the neighbourhood table.
+V24,fit,fit,workshop only,workshop only,yes,Core target venue; offer angle is workshop only.
+V25,fit,fit,both,both,yes,Core target venue; offer angle is both.
+V26,needs_human,needs_human,,,yes,Borderline venue type: nature play school.
